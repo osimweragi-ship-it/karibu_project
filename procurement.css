@@ -1,0 +1,21 @@
+form{
+    background-color: yellow;
+    padding: 30px;
+    margin:20px;
+    box-shadow:inset
+
+};
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+};
+
+    
+
+
+
+
+
